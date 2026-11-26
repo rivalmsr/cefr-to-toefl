@@ -6,6 +6,7 @@ The prefix label distinguishes the skill: `DIAG` (/diagnostic), `QUIZ` (/quiz),
 
 | Date | Scope | # items | Score | Notes |
 |------|-------|---------|-------|-------|
+| 2026-11-26 | QUIZ adaptive (Unit 1–3) | 12 | 12/12 (100%) | First Unit 3 session: `A2-going-to` MCQ 3/3, `A2-present-continuous-future` MCQ 3/3 (*be* kept in all items, *is leaving* spelling ✅); past simple *missed*, *pack*, *take a taxi* ✅; no errors. Tema: 7 Transportasi & arah. |
 | 2026-11-15 | VERB (A1: P2a, P2c, P4a, P4b, P4c, P4d) | 8 | 4/8 (50%) | ✓ break, stand, sell, sit; ✗ fly: fly, fly → flew, flown; swim: swim, swim → swam, swum; teach: teach, teach → taught, taught; fall: fall, fall → fell, fallen; pola baru: — |
 | 2026-11-15 | QUIZ [translate] (Unit 2 past be/simple) | 4 | 4/4 (100%) | `A2-past-be` Prod 2/2 (*we were very excited … concert was exciting*, *wasn't sick … was very tired*) → Prod 8/10 🟢, tag 🟢; `A2-past-simple` Prod 2/2 (*didn't wear*, *Did you describe*) → Prod 8/8; 🎉 Unit 2 tuntas; slip: *Did you yesterday describe* → time word at end |
 | 2026-11-15 | QUIZ adaptive (Unit 1–2) | 12 | 10/12 (83%) | Past be MCQ 4/4 (*soup was*, *Were the noodles*, *We weren't hungry*) ✅; ✗ *~~have had dinner last night~~* → had (finished time → past simple), ✗ *~~I was exciting~~* → disappointed (feeling word). Tema: 6 Makanan & restoran. |
