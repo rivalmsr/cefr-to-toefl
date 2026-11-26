@@ -6,6 +6,7 @@ The prefix label distinguishes the skill: `DIAG` (/diagnostic), `QUIZ` (/quiz),
 
 | Date | Scope | # items | Score | Notes |
 |------|-------|---------|-------|-------|
+| 2026-11-26 | VERB (A1: P1, P2a, P2b, P2c, P4a, P4b, P4c) | 8 | 4/8 (50%) | ✓ build, sit, swim, cut; ✗ fly: flied, flied → flew, flown; choose: choosen, choosen → chose, chosen; teach: teach, teach → taught, taught; stand: stand, stand → stood, stood; pola baru: — |
 | 2026-11-26 | QUIZ [translate] (Unit 3) | 4 | 2/4 (50%) | quiz-t #19, first Unit 3 production: `A2-present-continuous-future` Prod 2/2 (*I'm having dinner … tomorrow evening*, *Are you flying to Bali next week?*) ✅; `A2-going-to` Prod 0/2 ✗ *~~going to washing~~* → wash, *~~isn't going to buying~~* → buy (-ing after *going to*); *be* kept everywhere ✓; slip *~~in this weekend~~* → this weekend. |
 | 2026-11-26 | QUIZ adaptive (Unit 1–3) | 12 | 12/12 (100%) | First Unit 3 session: `A2-going-to` MCQ 3/3, `A2-present-continuous-future` MCQ 3/3 (*be* kept in all items, *is leaving* spelling ✅); past simple *missed*, *pack*, *take a taxi* ✅; no errors. Tema: 7 Transportasi & arah. |
 | 2026-11-15 | VERB (A1: P2a, P2c, P4a, P4b, P4c, P4d) | 8 | 4/8 (50%) | ✓ break, stand, sell, sit; ✗ fly: fly, fly → flew, flown; swim: swim, swim → swam, swum; teach: teach, teach → taught, taught; fall: fall, fall → fell, fallen; pola baru: — |
